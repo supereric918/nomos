@@ -1,6 +1,6 @@
 ---
 name: nomos
-description: Install and apply an ~8 KB AGENTS.md operating rulebook with 8 non-negotiable red lines (R1–R8), live-state checks, stop-and-warn triggers, working method, evidence-backed definition of done, pre-send checklist, and an agent-filled user profile. Works across Claude Code, OpenCode, Cursor, Codex, and Antigravity / Gemini CLI.
+description: Install and apply a ~9 KB AGENTS.md operating rulebook with 8 non-negotiable red lines (R1–R8), live-state checks, stop-and-warn triggers, working method, evidence-backed definition of done, pre-send checklist, and an agent-filled user profile. Works across Claude Code, OpenCode, Cursor, Codex, and Antigravity / Gemini CLI.
 ---
 
 # nomos (Meta-Skill)
@@ -10,8 +10,8 @@ Use this skill to install or apply a compact, human-readable operating rulebook 
 ## Core Templates
 
 Read the canonical template matching the user's working language:
-- English (`8,373 bytes`): [`templates/AGENTS.en.md`](templates/AGENTS.en.md)
-- Simplified Chinese (`7,767 bytes`): [`templates/AGENTS.zh-CN.md`](templates/AGENTS.zh-CN.md)
+- English (`8,817 bytes`): [`templates/AGENTS.en.md`](templates/AGENTS.en.md)
+- Simplified Chinese (`8,777 bytes`): [`templates/AGENTS.zh-CN.md`](templates/AGENTS.zh-CN.md)
 
 Structure (`0`–`8`):
 - **0. Precedence & start-up**: red lines > explicit instruction in this turn > rest of file > defaults; fill section 8 if empty.
@@ -47,6 +47,6 @@ python3 scripts/install.py --lang zh --target claude --dest /path/to/repo --back
 
 ## Editing Guardrails
 
-- Keep base templates under **10,240 bytes** (`~8 KB`) and combined template + all presets under **24,000 bytes**.
+- Keep base templates under **10,240 bytes** (`~9 KB`) and combined template + all presets under **24,000 bytes**.
 - Keep `AGENTS.md` byte-identical to `templates/AGENTS.en.md`.
 - Verify changes with `python3 -m unittest discover -s tests -v`.
