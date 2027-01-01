@@ -39,6 +39,10 @@ One command installs it across Claude Code, Cursor, Codex, OpenCode, and Antigra
 
 ## 30-second install
 
+> **No terminal? Let your AI agent install it for you.**  
+> Paste this into Claude Code, Cursor, Antigravity, OpenCode, or Codex:  
+> `Read https://github.com/supereric918/nomos and install the English protocol for all my clients in this workspace, then start the Section 8 onboarding interview.`
+
 One command installs the same rules across Claude Code, OpenCode, Cursor, Codex, and Antigravity / Gemini CLI. Zero external dependencies.
 
 ```bash

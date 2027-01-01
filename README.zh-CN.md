@@ -39,6 +39,9 @@
 
 ## 30 秒安装
 
+> **不会敲命令行？直接把下面这句话发给你的 Claude Code / Cursor / Antigravity / OpenCode：**  
+> `请阅读 https://github.com/supereric918/nomos，把中文版约法协议安装到我当前项目的所有客户端，然后按第 8 节开始采访建档。`
+
 一条命令把同一份规则装入 Claude Code、OpenCode、Cursor、Codex 与 Antigravity / Gemini CLI，零外部依赖。
 
 ```bash
