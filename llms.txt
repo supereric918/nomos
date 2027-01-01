@@ -1,0 +1,25 @@
+# nomos
+
+> Great human–AI collaboration starts with clear boundaries. Agent-native ~9 KB operating protocol for Claude Code, Cursor, Codex, OpenCode, and Antigravity / Gemini CLI.
+
+## Problem Solved
+Coding agents run off the rails without explicit operating boundaries—deleting files with `rm -rf`, pushing unasked, over-engineering guardrails, or claiming "done" without verifying. Piling up custom blocker scripts creates maintenance bloat (43.5% / 53,033 lines in the author's real audit). `nomos` replaces reactive script sprawl with one ~9 KB protocol written directly for agents to execute.
+
+## Key Facts
+- License: MIT (zero external dependencies)
+- Core template size: 8,817 bytes (`AGENTS.en.md`) / 8,777 bytes (`AGENTS.zh-CN.md`); <20 KB with all 4 presets
+- 8 non-negotiable red lines (R1–R8), pre-flight checks, CTO stop-and-challenge gate, proof-required done contract
+- Built-in YAML user profile (`<EMPTY>` state machine): your agent interviews you on turn one and remembers your role, style, and boundaries
+- Multi-client installer: one command writes `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, and `.cursor/rules/nomos.mdc`
+
+## Quick Start
+```bash
+curl -fsSL https://raw.githubusercontent.com/supereric918/nomos/main/scripts/install.sh | sh -s -- --lang en --target all --dry-run
+```
+
+## Key Files
+- [README (EN)](https://github.com/supereric918/nomos/blob/main/README.md)
+- [README (ZH)](https://github.com/supereric918/nomos/blob/main/README.zh-CN.md)
+- [English Protocol](https://github.com/supereric918/nomos/blob/main/templates/AGENTS.en.md)
+- [Chinese Protocol](https://github.com/supereric918/nomos/blob/main/templates/AGENTS.zh-CN.md)
+- [Presets](https://github.com/supereric918/nomos/tree/main/presets)
