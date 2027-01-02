@@ -3,7 +3,7 @@
 > Great human–AI collaboration starts with clear boundaries. Agent-native ~9 KB operating protocol for Claude Code, Cursor, Codex, OpenCode, and Antigravity / Gemini CLI.
 
 ## Problem Solved
-Coding agents run off the rails without explicit operating boundaries—deleting files with `rm -rf`, pushing unasked, over-engineering guardrails, or claiming "done" without verifying. Piling up custom blocker scripts creates maintenance bloat (43.5% / 53,033 lines in the author's real audit). `nomos` replaces reactive script sprawl with one ~9 KB protocol written directly for agents to execute.
+Coding agents run off the rails without explicit operating boundaries—deleting files with `rm -rf`, pushing unasked, agreeing blindly with flawed premises, claiming "done" without verifying, and drifting across multiple AI clients. `nomos` replaces scattered prose and reactive patch rules with one ~9 KB agent-native operating contract synced across 5 major clients.
 
 ## Key Facts
 - License: MIT (zero external dependencies)

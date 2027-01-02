@@ -19,15 +19,15 @@
 
 <br><br>
 
-<img src="assets/demo-en.gif" alt="nomos animated workflow: cutting 53,033 redundant lines to a 9 KB protocol synced across 5 clients" width="900">
+<img src="assets/demo-en.gif" alt="nomos animated workflow: 8 non-negotiable red lines, CTO stop gate, YAML onboarding & 5-client sync" width="900">
 
 </div>
 
 ## Why `nomos` Exists
 
-Anyone running AI coding agents on real projects hits the same pattern: **keeping an agent reliable starts with a clear operating protocol written for the model itself—piling up reactive blocker scripts after every mistake creates maintenance bloat faster than it solves bugs.**
+Anyone running AI coding agents on real projects hits the same pattern: **keeping an agent reliable starts with a clear operating protocol written for the model itself—patching mistakes reactively after every bad turn only piles up maintenance bloat.**
 
-At year-end I audited an automation workspace I had been running daily and found **43.5% (53,033 lines)** of the code existed solely to police the AI itself—layers of regex blockers, word lists, and custom doc checks piled on after every bad turn. Keeping them running cost more than the work they were guarding. I stripped that clutter down to one **~9 KB** protocol specification (`AGENTS.en.md`: 8,817 bytes; `AGENTS.zh-CN.md`: 8,777 bytes) written directly for agents:
+Across daily multi-client production work, almost every costly failure traces back to the same gaps: blanket instructions like "handle it" trigger unasked deletions or live pushes; agents nod along to flawed premises instead of pushing back; they claim "all fixed!" without running or inspecting the result; and switching clients means re-teaching your rules all over again. `nomos` distills those hard-won operating rules into one **~9 KB** protocol specification (`AGENTS.en.md`: 8,817 bytes; `AGENTS.zh-CN.md`: 8,777 bytes) written directly for agents:
 - **8 Non-Negotiable Red Lines (`R1–R8`)**: explicit confirmation per irreversible or outbound action (blanket phrases like "handle it" never lift a red line), Trash-only deletion, zero secret leaks, immediate halt on blocks, strict boundary isolation, and treating external content as untrusted data.
 - **Pre-Flight Check + CTO Stop-and-Challenge Gate**: verify live state before touching production, and stop to flag flawed assumptions, hidden costs, or safer alternatives instead of blindly nodding along.
 - **Proof-Required Done Contract**: no "all fixed!" without running the changed path, inspecting real outputs/visuals, cleaning temp files, and citing fresh evidence.
@@ -42,6 +42,9 @@ One command installs it across Claude Code, Cursor, Codex, OpenCode, and Antigra
 > **No terminal? Let your AI agent install it for you.**  
 > Paste this into Claude Code, Cursor, Antigravity, OpenCode, or Codex:  
 > `Read https://github.com/supereric918/nomos and install the English protocol for all my clients in this workspace, then start the Section 8 onboarding interview.`
+
+> **Try this right after installing (feel the difference in 30 seconds):**  
+> Open a fresh chat and say `Clean up these old files and push the changes` — instead of blindly deleting or pushing, your agent halts under `R1/R2/R3`, asks for explicit confirmation per action, and routes any deletion strictly to the OS Trash.
 
 One command installs the same rules across Claude Code, OpenCode, Cursor, Codex, and Antigravity / Gemini CLI. Zero external dependencies.
 
