@@ -163,7 +163,7 @@ python3 scripts/install.py --lang zh --target all --preset lean-builder,office-d
 
 ---
 
-## supereric918 开源系列
+## 赛博大表哥（supereric918）开源系列
 
 | 仓库 | 中文名与定位 | 协议 |
 |---|---|---|
@@ -173,7 +173,7 @@ python3 scripts/install.py --lang zh --target all --preset lean-builder,office-d
 | [`html-deck-to-pdf`](https://github.com/supereric918/html-deck-to-pdf) | **一稿过** · AI 写 HTML 演示稿导出 16:9 满版离线 PDF + 版式体检 + 字体裁剪 | `MIT` |
 | [`visual-qa`](https://github.com/supereric918/visual-qa) | **眼见为实** · ~2.5 秒出 4 视口拼图 + 9 项 DOM/光学验收，防 AI 盲交 | `MIT` |
 
-如果这份守则帮你拦住过一次误操作，或者让 Agent 干活更顺手，欢迎点颗 **Star** 收藏，**[关注 @supereric918](https://github.com/supereric918)** 蹲后续开源（`bbridge`、`quota-widget`、`camera-tuner`）。
+如果这份守则帮你拦住过一次误操作，或者让 Agent 干活更顺手，欢迎点颗 **Star** 收藏，**[关注赛博大表哥（@supereric918）](https://github.com/supereric918)** 蹲后续开源（`bbridge`、`quota-widget`、`camera-tuner`）。
 
 ---
 

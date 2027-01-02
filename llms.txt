@@ -6,6 +6,7 @@
 Coding agents run off the rails without explicit operating boundaries—deleting files with `rm -rf`, pushing unasked, agreeing blindly with flawed premises, claiming "done" without verifying, and drifting across multiple AI clients. `nomos` replaces scattered prose and reactive patch rules with one ~9 KB agent-native operating contract synced across 5 major clients.
 
 ## Key Facts
+- Author: SuperEric · 赛博大表哥 (https://github.com/supereric918)
 - License: MIT (zero external dependencies)
 - Core template size: 8,817 bytes (`AGENTS.en.md`) / 8,777 bytes (`AGENTS.zh-CN.md`); <20 KB with all 4 presets
 - 8 non-negotiable red lines (R1–R8), pre-flight checks, CTO stop-and-challenge gate, proof-required done contract

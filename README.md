@@ -164,7 +164,7 @@ No. It is a pure-markdown operating protocol plus a Python standard-library inst
 
 ---
 
-## Part of the supereric918 Open-Source Series
+## Part of the SuperEric · 赛博大表哥 (supereric918) Open-Source Series
 
 | Repository | What It Does | License |
 |---|---|---|
@@ -174,7 +174,7 @@ No. It is a pure-markdown operating protocol plus a Python standard-library inst
 | [`html-deck-to-pdf`](https://github.com/supereric918/html-deck-to-pdf) | Exact 16:9 HTML slide decks to offline PDFs with Poppler layout lint & font subsetting | `MIT` |
 | [`visual-qa`](https://github.com/supereric918/visual-qa) | 4-viewport visual QA contact sheet & 9 deterministic DOM/optical checks in ~2.5s warm | `MIT` |
 
-If this protocol kept an agent from doing something irreversible or bloated, drop a **Star** so it stays in your list, and **[Follow @supereric918](https://github.com/supereric918)** for upcoming drops (`bbridge`, `quota-widget`, `camera-tuner`).
+If this protocol kept an agent from doing something irreversible or bloated, drop a **Star** so it stays in your list, and **[Follow SuperEric · 赛博大表哥 (@supereric918)](https://github.com/supereric918)** for upcoming drops (`bbridge`, `quota-widget`, `camera-tuner`).
 
 ---
 
