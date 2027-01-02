@@ -183,6 +183,6 @@ python3 scripts/install.py --lang zh --target all --preset lean-builder,office-d
 
 <div align="center">
 
-作者：**赛博大表哥 · SuperEric**（[supereric918](https://github.com/supereric918) · `supereric918@gmail.com`）· MIT 协议
+作者：**赛博大表哥**（[@supereric918](https://github.com/supereric918) · `supereric918@gmail.com`）· MIT 协议
 
 </div>
