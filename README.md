@@ -1,12 +1,12 @@
 <div align="center">
 
+**English** &nbsp;|&nbsp; **[👉 简体中文文档 (Chinese)](README.zh-CN.md)**
+
 # `nomos`
 
 **Great human–AI collaboration starts with clear boundaries.**
 
 *nomos (Greek: law / convention) — a ~9 KB operating protocol written directly for AI agents: 8 non-negotiable red lines, a CTO stop-and-challenge gate, a proof-required done contract, YAML auto-onboarding, and one-command multi-client sync.*
-
-**English** | [简体中文](README.zh-CN.md)
 
 [![CI](https://github.com/supereric918/nomos/actions/workflows/ci.yml/badge.svg)](https://github.com/supereric918/nomos/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -169,7 +169,7 @@ No. It is a pure-markdown operating protocol plus a Python standard-library inst
 | Repository | What It Does | License |
 |---|---|---|
 | **[`nomos`](https://github.com/supereric918/nomos)** | ~9 KB agent-native operating protocol: 8 red lines, CTO stop gate & self-built user profile *(this repo)* | `MIT` |
-| [`amber`](https://github.com/supereric918/amber) | Multi-agent shared memory & registry MCP server (PostgreSQL + pgvector) with DB-enforced tamper resistance | `AGPL-3.0 + Commercial` |
+| [`amber`](https://github.com/supereric918/amber) | Multi-agent shared memory & registry MCP server (PostgreSQL 17 + pgvector) with DB-enforced tamper resistance | `AGPL-3.0 + Commercial` |
 | [`mcp-http-gateway`](https://github.com/supereric918/mcp-http-gateway) | Zero-dependency `stdio` → Streamable HTTP MCP gateway with lazy wake & 0 MB idle sleep | `MIT` |
 | [`html-deck-to-pdf`](https://github.com/supereric918/html-deck-to-pdf) | Exact 16:9 HTML slide decks to offline PDFs with Poppler layout lint & font subsetting | `MIT` |
 | [`visual-qa`](https://github.com/supereric918/visual-qa) | 4-viewport visual QA contact sheet & 9 deterministic DOM/optical checks in ~2.5s warm | `MIT` |

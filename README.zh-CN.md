@@ -1,12 +1,12 @@
 <div align="center">
 
+[English](README.md) &nbsp;|&nbsp; **简体中文**
+
 # `nomos` · 约法
 
 **人机协同的最高要义是明确边界，约法三章。**
 
 *nomos（希腊语：法典、律法）— 写给 AI Agent 直接执行的 ~9 KB 运行协议：8 条零妥协红线、CTO 主动叫停门、实证完成契约、YAML 自动建档与 5 大客户端一键同步。*
-
-[English](README.md) | **简体中文**
 
 [![CI](https://github.com/supereric918/nomos/actions/workflows/ci.yml/badge.svg)](https://github.com/supereric918/nomos/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -125,9 +125,9 @@ python3 scripts/install.py --lang zh --target all --preset lean-builder,office-d
 
 | 模块 | 适用场景 | 联动工具 |
 |---|---|---|
-| [`frontend-visual`](presets/frontend-visual.md) | 多视口实图验收、安静无头渲染、保护已认可视觉基线 | [`visual-qa`](https://github.com/supereric918/visual-qa) |
+| [`frontend-visual`](presets/frontend-visual.md) | 多视口实图验收、安静无头渲染、保护已认可视觉基线 | [`visual-qa`](https://github.com/supereric918/visual-qa/blob/main/README.zh-CN.md) |
 | [`lean-builder`](presets/lean-builder.md) | 精益团队与创始人：大白话取舍、聚焦 MVP、成本闸门、去内部黑话 | — |
-| [`office-docs`](presets/office-docs.md) | 办公数据/PPT/报表：零编数、代码核对总数、先样后量、逐页检查 | [`html-deck-to-pdf`](https://github.com/supereric918/html-deck-to-pdf) |
+| [`office-docs`](presets/office-docs.md) | 办公数据/PPT/报表：零编数、代码核对总数、先样后量、逐页检查 | [`html-deck-to-pdf`](https://github.com/supereric918/html-deck-to-pdf/blob/main/README.zh-CN.md) |
 | [`code-review`](presets/code-review.md) | 零上下文冷启动独立审稿、同类缺陷全盘查、按严重度报问题 | — |
 
 同时叠加全部 4 个模块后，总体积为 **19,514 字节**（中文）/ **19,544 字节**（英文），低于 CI 的 24,000 字节上限。
@@ -167,11 +167,11 @@ python3 scripts/install.py --lang zh --target all --preset lean-builder,office-d
 
 | 仓库 | 中文名与定位 | 协议 |
 |---|---|---|
-| **[`nomos`](https://github.com/supereric918/nomos)** | **约法** · 给 Agent 的 ~9 KB 运行协议：8 条红线、CTO 叫停门与自动建档 *（当前项目）* | `MIT` |
-| [`amber`](https://github.com/supereric918/amber) | **琥珀** · 多 Agent 共享记忆与资产中枢（PostgreSQL + pgvector），数据库层防篡改 | `AGPL-3.0 + Commercial` |
-| [`mcp-http-gateway`](https://github.com/supereric918/mcp-http-gateway) | **MCP 中枢** · 零依赖 `stdio` → HTTP 共享网关，按需唤醒、闲时 0 MB 休眠 | `MIT` |
-| [`html-deck-to-pdf`](https://github.com/supereric918/html-deck-to-pdf) | **一稿过** · AI 写 HTML 演示稿导出 16:9 满版离线 PDF + 版式体检 + 字体裁剪 | `MIT` |
-| [`visual-qa`](https://github.com/supereric918/visual-qa) | **眼见为实** · ~2.5 秒出 4 视口拼图 + 9 项 DOM/光学验收，防 AI 盲交 | `MIT` |
+| **[`nomos`](https://github.com/supereric918/nomos/blob/main/README.zh-CN.md)** | **约法** · 给 Agent 的 ~9 KB 运行协议：8 条红线、CTO 叫停门与自动建档 *（当前项目）* | `MIT` |
+| [`amber`](https://github.com/supereric918/amber/blob/main/README.zh-CN.md) | **琥珀** · 多 Agent 共享记忆与资产中枢（PostgreSQL 17 + pgvector），数据库层防篡改 | `AGPL-3.0 + Commercial` |
+| [`mcp-http-gateway`](https://github.com/supereric918/mcp-http-gateway/blob/main/README.zh-CN.md) | **MCP 中枢** · 零依赖 `stdio` → HTTP 共享网关，按需唤醒、闲时 0 MB 休眠 | `MIT` |
+| [`html-deck-to-pdf`](https://github.com/supereric918/html-deck-to-pdf/blob/main/README.zh-CN.md) | **一稿过** · AI 写 HTML 演示稿导出 16:9 满版离线 PDF + 版式体检 + 字体裁剪 | `MIT` |
+| [`visual-qa`](https://github.com/supereric918/visual-qa/blob/main/README.zh-CN.md) | **眼见为实** · ~2.5 秒出 4 视口拼图 + 9 项 DOM/光学验收，防 AI 盲交 | `MIT` |
 
 如果这份守则帮你拦住过一次误操作，或者让 Agent 干活更顺手，欢迎点颗 **Star** 收藏，**[关注赛博大表哥（@supereric918）](https://github.com/supereric918)** 蹲后续开源（`bbridge`、`quota-widget`、`camera-tuner`）。
 
@@ -183,6 +183,6 @@ python3 scripts/install.py --lang zh --target all --preset lean-builder,office-d
 
 <div align="center">
 
-作者：**SuperEric · 赛博大表哥**（[supereric918](https://github.com/supereric918) · `supereric918@gmail.com`）· MIT 协议
+作者：**赛博大表哥 · SuperEric**（[supereric918](https://github.com/supereric918) · `supereric918@gmail.com`）· MIT 协议
 
 </div>
